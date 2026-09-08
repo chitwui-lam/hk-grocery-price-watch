@@ -1,0 +1,5 @@
+# Optional watchlist of SKUs to highlight (sample data only)
+watchlist:
+  - SKU-001
+  - SKU-003
+  - SKU-004

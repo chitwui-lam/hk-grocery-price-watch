@@ -1,0 +1,19 @@
+store,sku,product_name,category,price_hkd,unit,observed_date
+Store A,SKU-001,Sample Milk 1L,Dairy,18.90,1L,2026-09-01
+Store B,SKU-001,Sample Milk 1L,Dairy,17.50,1L,2026-09-01
+Store C,SKU-001,Sample Milk 1L,Dairy,19.20,1L,2026-09-01
+Store A,SKU-002,Sample White Bread,Bakery,14.50,loaf,2026-09-01
+Store B,SKU-002,Sample White Bread,Bakery,13.90,loaf,2026-09-01
+Store C,SKU-002,Sample White Bread,Bakery,15.00,loaf,2026-09-01
+Store A,SKU-003,Sample Eggs 12pc,Dairy,32.00,dozen,2026-09-01
+Store B,SKU-003,Sample Eggs 12pc,Dairy,29.80,dozen,2026-09-01
+Store C,SKU-003,Sample Eggs 12pc,Dairy,31.50,dozen,2026-09-01
+Store A,SKU-004,Sample Rice 5kg,Pantry,68.00,5kg,2026-09-01
+Store B,SKU-004,Sample Rice 5kg,Pantry,72.50,5kg,2026-09-01
+Store C,SKU-004,Sample Rice 5kg,Pantry,65.90,5kg,2026-09-01
+Store A,SKU-005,Sample Apples 4pc,Produce,28.00,pack,2026-09-01
+Store B,SKU-005,Sample Apples 4pc,Produce,26.50,pack,2026-09-01
+Store C,SKU-005,Sample Apples 4pc,Produce,27.80,pack,2026-09-01
+Store A,SKU-006,Sample Instant Noodles 5pk,Pantry,22.90,pack,2026-09-01
+Store B,SKU-006,Sample Instant Noodles 5pk,Pantry,21.50,pack,2026-09-01
+Store C,SKU-006,Sample Instant Noodles 5pk,Pantry,23.00,pack,2026-09-01
